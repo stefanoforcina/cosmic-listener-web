@@ -5,8 +5,9 @@
     <img src="https://img.shields.io/badge/Bootstrap-5-7952B3" alt="Bootstrap 5">
     <img src="https://img.shields.io/badge/Chart.js-Visualization-FF6384" alt="Chart.js">
 </p>
-
-<img src="assets/logo.png" style="width:500px">
+<div style="display:flex;">
+    <img src="assets/img/logo.png" style="width: 500px; justify-content: center;">
+</div>
 
 <h1>Cosmic Listener Web</h1>
 
