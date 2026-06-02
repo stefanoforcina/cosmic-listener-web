@@ -1,0 +1,32 @@
+body,
+p,
+span,
+table,
+h1,
+h3,
+h4,
+h5,
+h6,
+card,
+card-header,
+form,
+small {
+    font-family: "JetBrains Mono", monospace;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+h2 {
+    font-weight: 700;
+}
+
+select,
+select option,
+.form-select {
+    font-family: "JetBrains Mono", monospace !important;
+}
+
+#channelsTable {
+    font-size: 0.9rem;
+}
