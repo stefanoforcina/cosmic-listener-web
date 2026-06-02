@@ -1,5 +1,4 @@
 <h1>Cosmic Listener Web</h1>
-<hr>
 <p>
     <img src="https://img.shields.io/badge/License-MIT-green.svg" alt="MIT License">
     <img src="https://img.shields.io/badge/PHP-8.0%2B-777BB4" alt="PHP 8+">
