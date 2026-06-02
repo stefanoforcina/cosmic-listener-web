@@ -6,8 +6,8 @@
     <img src="https://img.shields.io/badge/Chart.js-Visualization-FF6384" alt="Chart.js">
 </p>
 
-<div style="text-align: center;">
-    <img src="assets/img/logo.png" style="width: 500px;">
+<div align="center">
+  <img src="assets/img/logo.png" width="500">
 </div>
 
 <h1>Cosmic Listener Web</h1>
