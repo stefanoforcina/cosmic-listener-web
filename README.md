@@ -62,9 +62,5 @@ Interactive Analysis Dashboard
 <h2>License</h2>
 
 <p>
-    This project is released under the MIT License.
-</p>
-
-<p>
-    Created by <strong>Stefano Forcina</strong>.
+    MIT License.
 </p>
