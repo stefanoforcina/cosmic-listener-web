@@ -59,6 +59,10 @@ Interactive Analysis Dashboard
     <li>Aladin Sky Atlas</li>
 </ul>
 
+<h2>Screenshot</h2>
+
+<img src="assets/img/screenshot.png" width="100%">
+
 <h2>License</h2>
 
 <p>
