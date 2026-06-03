@@ -1,10 +1,11 @@
 <h1>Cosmic Listener Web</h1>
 <p>
-    <img src="https://img.shields.io/badge/License-MIT-green.svg" alt="MIT License">
+    <img src="https://img.shields.io/badge/Version-1.0.0-blue" alt="Version 1.0.0">
     <img src="https://img.shields.io/badge/PHP-7.0%2B-777BB4" alt="PHP 7+">
     <img src="https://img.shields.io/badge/SQLite-Database-003B57" alt="SQLite">
     <img src="https://img.shields.io/badge/Bootstrap-5-7952B3" alt="Bootstrap 5">
     <img src="https://img.shields.io/badge/Chart.js-Visualization-FF6384" alt="Chart.js">
+    <img src="https://img.shields.io/badge/License-MIT-green.svg" alt="MIT License">
 </p>
 
 <div align="center">
