@@ -19,52 +19,26 @@
         <div class="collapse navbar-collapse" id="mainNavbar">
             <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
                 <li class="nav-item">
-                    <a class="nav-link active" href="#">
+                    <a class="nav-link active" href="index.php">
                         Dashboard
                     </a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="#">
-                        Signals
+                    <a class="nav-link" href="pages/observations.php">
+                        Observations
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="pages/search.php">
+                        Search
                     </a>
                 </li>
                 <li class="nav-item">
                     <a class="nav-link" href="#">
-                        Statistics
+                        About
                     </a>
                 </li>
-                <li class="nav-item dropdown">
-                    <a
-                        class="nav-link dropdown-toggle"
-                        href="#"
-                        role="button"
-                        data-bs-toggle="dropdown"
-                    >
-                        Charts
-                    </a>
-                    <ul class="dropdown-menu dropdown-menu-dark">
-                        <li>
-                            <a class="dropdown-item" href="#">
-                                Mean Spectrum
-                            </a>
-                        </li>
-                        <li>
-                            <a class="dropdown-item" href="#">
-                                SNR Score
-                            </a>
-                        </li>
-                        <li>
-                            <a class="dropdown-item" href="#">
-                                Peak Intensity
-                            </a>
-                        </li>
-                        <li>
-                            <a class="dropdown-item" href="#">
-                                Noise Distribution
-                            </a>
-                        </li>
-                    </ul>
-                </li>
+                <!--
                 <li class="nav-item dropdown">
                     <a
                         class="nav-link dropdown-toggle"
@@ -92,6 +66,7 @@
                         </li>
                     </ul>
                 </li>
+                -->
             </ul>
             <div class="d-flex gap-2">
                 <form
