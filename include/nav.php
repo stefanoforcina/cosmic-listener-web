@@ -19,7 +19,7 @@
         <div class="collapse navbar-collapse" id="mainNavbar">
             <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
                 <li class="nav-item">
-                    <a class="nav-link active" href="/altri/seti/index.php">
+                    <a class="nav-link" href="/altri/seti/index.php">
                         Dashboard
                     </a>
                 </li>
