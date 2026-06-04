@@ -3,6 +3,17 @@ include "../include/header.php";
 include "../include/nav.php";
 
 $db = new SQLite3("../data/observation.db");
+$channels = null;
+
+/* QUERY CHANNELS */
+$stmt = $db->prepare("
+        SELECT *
+        FROM channels
+    ");
+$result = $stmt->execute();
+while ($row = $result->fetchArray(SQLITE3_ASSOC)) {
+    $channels[] = $row;
+}
 ?>
 
 <div class="container">
@@ -19,6 +30,13 @@ $db = new SQLite3("../data/observation.db");
                 <div class="col-md-5">
                     <select class="form-select" id="channel_min" name="channel_min">
                         <option value="">Min</option>
+                        <?php
+                        $channels_ord = array_column($channels, "channel");
+                        sort($channels_ord, SORT_NUMERIC);
+                        foreach ($channels_ord as $channel_ord): ?>
+                        <option value="<?php echo $channel_ord; ?>"><?php echo $channel_ord; ?></option>
+                        <?php endforeach;
+                        ?>
                     </select>
                 </div>
                 <div class="col-md-5">
@@ -32,6 +50,13 @@ $db = new SQLite3("../data/observation.db");
                 <div class="col-md-5">
                     <select class="form-select" id="frequency_min" name="frequency_min">
                         <option value="">Min</option>
+                        <?php
+                        $frequencies = array_column($channels, "frequency_mhz");
+                        sort($frequencies, SORT_NUMERIC);
+                        foreach ($frequencies as $frequency): ?>
+                        <option value="<?php echo $frequency; ?>"><?php echo $frequency; ?></option>
+                        <?php endforeach;
+                        ?>
                     </select>
                 </div>
                 <div class="col-md-5">
@@ -92,10 +117,10 @@ $db = new SQLite3("../data/observation.db");
                     </select>
                 </div>
                 <div class="col-12 mt-3">
-                    <button type="submit" class="btn btn-primary">
+                    <button type="submit" class="btn btn-sm btn-primary">
                         Filter
                     </button>
-                    <a href="?" class="btn btn-secondary">
+                    <a href="?" class="btn btn-sm btn-secondary">
                         Reset
                     </a>
                 </div>
