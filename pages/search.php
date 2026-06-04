@@ -3,17 +3,38 @@ include "../include/header.php";
 include "../include/nav.php";
 
 $db = new SQLite3("../data/observation.db");
-$channels = null;
 
-/* QUERY CHANNELS */
-$stmt = $db->prepare("
-        SELECT *
-        FROM channels
-    ");
-$result = $stmt->execute();
-while ($row = $result->fetchArray(SQLITE3_ASSOC)) {
-    $channels[] = $row;
-}
+$sql = "
+    SELECT
+        MIN(channel) AS min_channel,
+        MAX(channel) AS max_channel,
+        MIN(frequency_mhz) AS min_frequency,
+        MAX(frequency_mhz) AS max_frequency,
+        MIN(mean) AS min_mean,
+        MAX(mean) AS max_mean,
+        MIN(std) AS min_std,
+        MAX(std) AS max_std,
+        MIN(max) AS min_peak,
+        MAX(max) AS max_peak,
+        MIN(snr_score) AS min_snr,
+        MAX(snr_score) AS max_snr
+    FROM channels
+";
+
+$result = $db->querySingle($sql, true);
+
+$min_channel = $result["min_channel"];
+$max_channel = $result["max_channel"];
+$min_frequency = $result["min_frequency"];
+$max_frequency = $result["max_frequency"];
+$min_mean = $result["min_mean"];
+$max_mean = $result["max_mean"];
+$min_std = $result["min_std"];
+$max_std = $result["max_std"];
+$min_peak = $result["min_peak"];
+$max_peak = $result["max_peak"];
+$min_snr = $result["min_snr"];
+$max_snr = $result["max_snr"];
 ?>
 
 <div class="container">
@@ -30,13 +51,6 @@ while ($row = $result->fetchArray(SQLITE3_ASSOC)) {
                 <div class="col-md-5">
                     <select class="form-select" id="channel_min" name="channel_min">
                         <option value="">Min</option>
-                        <?php
-                        $channels_ord = array_column($channels, "channel");
-                        sort($channels_ord, SORT_NUMERIC);
-                        foreach ($channels_ord as $channel_ord): ?>
-                        <option value="<?php echo $channel_ord; ?>"><?php echo $channel_ord; ?></option>
-                        <?php endforeach;
-                        ?>
                     </select>
                 </div>
                 <div class="col-md-5">
@@ -50,13 +64,6 @@ while ($row = $result->fetchArray(SQLITE3_ASSOC)) {
                 <div class="col-md-5">
                     <select class="form-select" id="frequency_min" name="frequency_min">
                         <option value="">Min</option>
-                        <?php
-                        $frequencies = array_column($channels, "frequency_mhz");
-                        sort($frequencies, SORT_NUMERIC);
-                        foreach ($frequencies as $frequency): ?>
-                        <option value="<?php echo $frequency; ?>"><?php echo $frequency; ?></option>
-                        <?php endforeach;
-                        ?>
                     </select>
                 </div>
                 <div class="col-md-5">
