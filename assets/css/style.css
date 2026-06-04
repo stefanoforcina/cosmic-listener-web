@@ -26,7 +26,3 @@ select option,
 .form-select {
     font-family: "JetBrains Mono", monospace !important;
 }
-
-#channelsTable {
-    font-size: 0.9rem;
-}
