@@ -43,7 +43,7 @@ $max_snr = round($result["max_snr"], 2);
         <span>Search</span>
     </div>
     <div class="card-body">
-        <form method="get">
+        <form method="post" action="results.php" id="search_form">
             <div class="row g-3">
                 <div class="col-md-2">
                     <label for="channel_min" class="form-label">Channel</label>
@@ -214,6 +214,26 @@ $max_snr = round($result["max_snr"], 2);
         </div>
     </div>
 </div>
+
+<div class="container-fluid">
+    <div id="table_result" style="display:none"></div>
+</div>
+
+<script>
+document.getElementById("search_form").addEventListener("submit", function(e) {
+    e.preventDefault();
+    let formData = new FormData(this);
+    fetch("results.php", {
+        method: "POST",
+        body: formData
+    })
+    .then(response => response.text())
+    .then(html => {
+        document.getElementById("table_result").innerHTML = html;
+        document.getElementById("table_result").style.display = "block";
+    });
+});
+</script>
 
 <?php include "../include/footer.php";
 ?>
