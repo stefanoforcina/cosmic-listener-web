@@ -43,7 +43,7 @@ $max_snr = round($result["max_snr"], 2);
         <span>Search</span>
     </div>
     <div class="card-body">
-        <form method="post" action="results.php" id="search_form">
+        <form id="search_form">
             <div class="row g-3">
                 <div class="col-md-2">
                     <label for="channel_min" class="form-label">Channel</label>
@@ -205,7 +205,7 @@ $max_snr = round($result["max_snr"], 2);
                     <button type="submit" class="btn btn-sm btn-primary">
                         Filter
                     </button>
-                    <a href="?" class="btn btn-sm btn-secondary">
+                    <a href="#" class="btn btn-sm btn-secondary" id="reset">
                         Reset
                     </a>
                 </div>
@@ -232,6 +232,15 @@ document.getElementById("search_form").addEventListener("submit", function(e) {
         document.getElementById("table_result").innerHTML = html;
         document.getElementById("table_result").style.display = "block";
     });
+});
+</script>
+
+<script>
+document.getElementById("reset").addEventListener("click", function(e) {
+    e.preventDefault();
+    document.getElementById("search_form").reset();
+    document.getElementById("table_result").style.display = "none";
+    document.getElementById("table_result").innerHTML = "";
 });
 </script>
 
