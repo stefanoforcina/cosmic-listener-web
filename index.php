@@ -29,10 +29,9 @@ if (isset($_POST["observation_id"])) {
             FROM channels
             WHERE observation_id = :id
             ORDER BY channel ASC
-            LIMIT 100 OFFSET :offset
+            LIMIT $limit OFFSET $offset
         ");
     $stmt->bindValue(":id", (int) $_POST["observation_id"], SQLITE3_INTEGER);
-    $stmt->bindValue(":offset", $offset, SQLITE3_INTEGER);
     $result = $stmt->execute();
     while ($row = $result->fetchArray(SQLITE3_ASSOC)) {
         $channels[] = $row;
@@ -63,7 +62,7 @@ if (isset($_POST["observation_id"])) {
     $result = $stmt->execute();
     $row = $result->fetchArray(SQLITE3_ASSOC);
     $totalChannels = $row["total"];
-    $totalPages = ceil($totalChannels / 100);
+    $totalPages = ceil($totalChannels / $limit);
 
     $db->close();
 
