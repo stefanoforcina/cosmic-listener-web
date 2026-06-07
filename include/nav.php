@@ -19,17 +19,17 @@
         <div class="collapse navbar-collapse" id="mainNavbar">
             <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
                 <li class="nav-item">
-                    <a class="nav-link" href="/altri/seti/index.php">
+                    <a class="nav-link" href="/altri/cosmic_listener_web/index.php">
                         Dashboard
                     </a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="/altri/seti/pages/observations.php">
+                    <a class="nav-link" href="/altri/cosmic_listener_web/pages/observations.php">
                         Observations
                     </a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="/altri/seti/pages/search.php">
+                    <a class="nav-link" href="/altri/cosmic_listener_web/pages/search.php">
                         Search
                     </a>
                 </li>
